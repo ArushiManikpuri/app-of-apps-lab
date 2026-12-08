@@ -5,4 +5,4 @@ resources:
   - service.yaml
 images:
   - name: ghcr.io/arushimanikpuri/shack-app
-    newTag: sha-57bff2e # GitHub Actions rewrites this line on every release
+    newTag: sha-37b52ec # GitHub Actions rewrites this line on every release
