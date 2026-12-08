@@ -11,7 +11,7 @@ metadata:
 spec:
   project: platform
   source:
-    repoURL: https://github.com/jaiswaladi246/shack-gitops.git
+    repoURL: https://github.com/arushimanikpuri/shack-gitops.git
     targetRevision: main
     path: apps/tools
   destination:

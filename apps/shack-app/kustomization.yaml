@@ -4,5 +4,5 @@ resources:
   - deployment.yaml
   - service.yaml
 images:
-  - name: ghcr.io/jaiswaladi246/shack-app
+  - name: ghcr.io/arushimanikpuri/shack-app
     newTag: sha-57bff2e # GitHub Actions rewrites this line on every release

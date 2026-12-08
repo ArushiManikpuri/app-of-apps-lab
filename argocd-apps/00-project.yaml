@@ -9,7 +9,7 @@ metadata:
 spec:
   description: Apps managed by the shack-gitops root app
   sourceRepos:
-    - https://github.com/jaiswaladi246/shack-gitops.git
+    - https://github.com/arushimanikpuri/shack-gitops.git
   destinations:
     - server: https://kubernetes.default.svc
       namespace: cache

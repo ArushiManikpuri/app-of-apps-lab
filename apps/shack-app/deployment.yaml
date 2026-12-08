@@ -18,7 +18,7 @@ spec:
         - name: ghcr-pull          # created once with kubectl, never stored in Git
       containers:
         - name: shack-app
-          image: ghcr.io/jaiswaladi246/shack-app   # the tag comes from kustomization.yaml
+          image: ghcr.io/arushimanikpuri/shack-app   # the tag comes from kustomization.yaml
           ports:
             - containerPort: 3000
           env:
